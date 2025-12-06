@@ -1,0 +1,19 @@
+# Núcleo numérico y científico
+numpy==1.23.5
+
+# Gráficos
+matplotlib==3.7.5
+
+# Entorno Gym clásico (compatible con 3.8)
+#gym==0.21.0
+
+# Renderizado de entornos de gym
+pyglet==1.5.11
+
+# Utilidades varias
+cloudpickle==2.2.1
+scipy==1.10.1
+
+# Para notebooks si decides usar alguno
+jupyterlab==3.6.7
+ipykernel==6.29.5
